@@ -1,0 +1,9 @@
+
+.env
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
